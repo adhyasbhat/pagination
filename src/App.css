@@ -1,0 +1,28 @@
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+}
+.card{
+  border: 2px solid white;
+  padding: 2px;
+  margin:2px;
+  width: 15em;
+}
+.image{
+  height: 10em;
+  width: 10em;
+}
+.pagination-container{
+  margin: 10px;
+  padding: 2px;
+}
+.pagination-numbers{
+  margin: 4px;
+  padding: 8px;
+  border: 1px solid white;
+ 
+}
+.active{
+  background: palevioletred;
+  border: 1px solid palevioletred;
+}
